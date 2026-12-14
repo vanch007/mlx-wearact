@@ -1,0 +1,32 @@
+# Byte-compiled / Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+
+# macOS
+.DS_Store
+
+# Downloaded / converted model weights & upstream clones
+weights/
+models/
+upstream/
+*.safetensors
+*.pth
+*.pt
+*.bin
+*.onnx
+
+# Generated demo outputs
+outputs/
+*.mp4
+*.mov
+*.jpg
+*.jpeg
+*.png
+!assets/*.png
+!assets/*.jpg

@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mlx-wearact"
+version = "0.1.0"
+description = "Pure MLX port of WearAct-480p (Wan2.2-TI2V-5B causal streaming video virtual try-on) for Apple Silicon"
+requires-python = ">=3.10"
+dependencies = [
+    "mlx>=0.24.0",
+    "numpy>=1.24.0",
+    "pillow>=10.0.0",
+    "opencv-python>=4.8.0",
+    "imageio>=2.31.0",
+    "imageio-ffmpeg>=0.4.9",
+    "transformers>=4.44.0",
+    "sentencepiece>=0.2.0",
+    "ftfy>=6.1.0",
+    "regex>=2023.0.0",
+]
+
+[project.scripts]
+mlx-wearact = "mlx_wearact.cli:main"
+mlx-wearact-convert = "mlx_wearact.convert:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["mlx_wearact*"]
